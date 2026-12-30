@@ -16,7 +16,7 @@ Download the repository, then open the contents page of a language in a web brow
 
 ## What has been checked
 
-- **Chapters 55 to 78:** 152 claims were checked by AI on December 30, 2026, against sources or by calculation, and ten were corrected in all three languages.
+- **Chapters 55 to 78:** 152 claims were checked by AI on December 30, 2026, against sources or by calculation, and ten were corrected in all three languages. The pictures, labels and wording of chapters 64, 65, 71, 74, 77 and 78 were then improved after a separate AI review.
 - **Chapters 1 to 54:** the facts have not been checked this way yet.
 - **Not done yet:** no physics teacher has reviewed the book, and the home experiments have not been tried out. An adult should read an experiment before a child does it.
 
